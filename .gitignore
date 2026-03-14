@@ -1,41 +1,24 @@
-# Environment variables
+# Environment variables — never commit API keys
 .env
 .env.local
-.env.development
-.env.test
-.env.production
+.env.*
 
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
 *.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
 *.egg-info/
-.installed.cfg
+dist/
+build/
 *.egg
 
-# Jupyter Notebook
-.ipynb_checkpoints
+# Jupyter
+.ipynb_checkpoints/
 
 # Virtual environments
 venv/
 env/
 ENV/
-env.bak/
-venv.bak/
 
 # IDE
 .vscode/
@@ -46,3 +29,6 @@ venv.bak/
 # OS
 .DS_Store
 Thumbs.db
+
+# Misc
+nul

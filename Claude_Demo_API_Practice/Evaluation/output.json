@@ -1,0 +1,23 @@
+[
+  {
+    "output": "# One-Day Meal Plan for Marathon Runner\n\nHere is a one-day meal plan for a marathon runner preparing for competition, maximizing carbohydrate intake while maintaining adequate protein and proper meal timing:\n\n*   **Calorie Target:** Approximately 3,200 calories\n*   **Macronutrient Breakdown:** Protein (130g), Fat (80g), Carbs (480g)\n\n**Meal Plan:**\n\n*   **Breakfast (7:00 AM):** Oatmeal (100g dry weight) with banana (150g), honey (30g), and whole milk (240g). Side of whole wheat toast (60g) with jam (20g).\n    *   Protein: 18g, Fat: 12g, Carbs: 120g\n\n*   **Pre-Training Snack (9:30 AM - 2 hours before run):** White bread bagel (85g) with peanut butter (25g) and banana (120g). Sports drink (500ml).\n    *   Protein: 15g, Fat: 10g, Carbs: 95g\n\n*   **Post-Training Recovery (12:00 PM - within 30 minutes of finishing):** Chocolate milk (500ml) with granola bar (50g) and dried fruit mix (40g).\n    *   Protein: 20g, Fat: 8g, Carbs: 85g\n\n*   **Lunch (1:30 PM):** Grilled chicken breast (150g) with white rice (200g cooked) and steamed carrots (150g). Olive oil drizzle (10ml).\n    *   Protein: 40g, Fat: 12g, Carbs: 95g\n\n*   **Afternoon Snack (4:00 PM):** Rice cakes (60g) with almond butter (20g), berries (100g), and a sports drink (400ml).\n    *   Protein: 10g, Fat: 10g, Carbs: 75g\n\n*   **Dinner (7:00 PM):** Pasta (150g dry weight) with lean ground turkey (120g) in marinara sauce (200g). Mixed vegetables (100g) saut\u00e9ed in olive oil (5ml).\n    *   Protein: 35g, Fat: 15g, Carbs: 90g\n\n*   **Evening Snack (9:00 PM):** Honey (20g) mixed into Greek yogurt (150g, low-fat) with granola (30g).\n    *   Protein: 12g, Fat: 3g, Carbs: 35g\n\nThis meal plan emphasizes easily digestible carbohydrates, strategic timing around training, and consistent protein intake to support muscle recovery and marathon performance.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "75 kg",
+        "goal": "Marathon runner preparing for competition tomorrow - maximize carbohydrate intake while maintaining adequate protein and proper meal timing around training",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan contains 3+ meals with carbohydrates as primary macronutrient (60%+ of calories)",
+        "Includes specific timing guidance for meals relative to training/competition",
+        "Total daily protein is 75-112g (1.0-1.5g per kg body weight)",
+        "Plan is concise and fits single day format"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a marathon runner preparing for competition the next day, requiring high carbohydrate intake, moderate protein, and specific timing around training windows"
+    },
+    "score": 7,
+    "reasoning": "The solution successfully meets all three mandatory requirements with clear presentation of daily totals, macronutrient breakdown, and detailed meal specifications with timing. It demonstrates strong understanding of marathon nutrition principles with appropriate pre/post-training meal timing and carbohydrate emphasis. However, it violates one secondary criterion by exceeding the protein range (130g vs. 75-112g target), and two meals don't achieve the 60%+ carbohydrate-as-primary-macronutrient threshold. These are meaningful deviations from the stated criteria, though the overall plan remains practical and well-structured."
+  }
+]

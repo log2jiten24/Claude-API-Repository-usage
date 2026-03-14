@@ -1,0 +1,18 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "75 kg",
+      "goal": "Marathon runner preparing for competition tomorrow - maximize carbohydrate intake while maintaining adequate protein and proper meal timing around training",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan contains 3+ meals with carbohydrates as primary macronutrient (60%+ of calories)",
+      "Includes specific timing guidance for meals relative to training/competition",
+      "Total daily protein is 75-112g (1.0-1.5g per kg body weight)",
+      "Plan is concise and fits single day format"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a marathon runner preparing for competition the next day, requiring high carbohydrate intake, moderate protein, and specific timing around training windows"
+  }
+]
